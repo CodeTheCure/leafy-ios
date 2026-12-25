@@ -1,0 +1,36 @@
+# Secrets — never commit. Copy Config/Secrets.example.xcconfig to Config/Secrets.xcconfig.
+Config/Secrets.xcconfig
+*.env
+.env*
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+
+# Leafy.xcodeproj is generated from project.yml by XcodeGen (`xcodegen generate`) and committed
+# so the project opens without XcodeGen; per-user state inside it is ignored above.
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/*/.build/
+Packages/*/.swiftpm/
+Packages/*/Package.resolved
+
+# Test output
+*.xcresult
+fastlane/test_output
+
+# macOS
+.DS_Store

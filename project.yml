@@ -1,0 +1,203 @@
+# Leafy for iOS — generate the Xcode project with `xcodegen generate`.
+# Sources use Xcode 16+ synchronized folders: new files are picked up without regenerating.
+name: Leafy
+
+options:
+  bundleIdPrefix: org.codethecure
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  groupSortPosition: top
+  xcodeVersion: "26.0"
+
+configFiles:
+  Debug: Config/Base.xcconfig
+  Release: Config/Base.xcconfig
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    ENABLE_PREVIEWS: YES
+    LOCALIZATION_PREFERS_STRING_CATALOGS: YES
+    SWIFT_EMIT_LOC_STRINGS: YES
+
+packages:
+  Supabase:
+    url: https://github.com/supabase/supabase-swift
+    exactVersion: 2.55.8
+  LeafyCore:
+    path: Packages/LeafyCore
+  LeafySync:
+    path: Packages/LeafySync
+  LeafyAssistantKit:
+    path: Packages/LeafyAssistantKit
+
+targets:
+  Leafy:
+    type: application
+    platform: iOS
+    sources:
+      - path: Leafy
+        type: syncedFolder
+      - path: Shared
+        type: syncedFolder
+    dependencies:
+      - package: Supabase
+        product: Supabase
+      - package: LeafyCore
+        product: LeafyCore
+      - package: LeafySync
+        product: LeafySync
+      - package: LeafyAssistantKit
+        product: LeafyAssistantKit
+      - target: LeafyWidgets
+        embed: true
+    info:
+      path: Config/Leafy-Info.plist
+      properties:
+        CFBundleDisplayName: Leafy
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSRequiresIPhoneOS: true
+        ITSAppUsesNonExemptEncryption: false
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIUserInterfaceStyle: Automatic
+        NSMicrophoneUsageDescription: Leafy listens only while you talk to it, so it can hear what you ask. Audio stays on your iPhone.
+        NSSpeechRecognitionUsageDescription: Leafy turns your words into text on your iPhone so it can log symptoms, set reminders and answer questions.
+        NSCameraUsageDescription: Leafy uses the camera to scan paper documents and recovery-key QR codes. Scans are read on your iPhone.
+        NSContactsUsageDescription: Leafy looks up the person you name when you ask it to call or text someone. It always asks before calling or texting.
+        NSSupportsLiveActivities: true
+        NSSupportsLiveActivitiesFrequentUpdates: false
+        CFBundleURLTypes:
+          - CFBundleURLName: org.codethecure.leafy
+            CFBundleURLSchemes:
+              - leafy
+        LSApplicationQueriesSchemes:
+          - calshow
+          - x-apple-reminderkit
+          - mobilenotes
+          - music
+          - shortcuts
+          - photos-redirect
+          - maps
+          - comgooglemaps
+          - youtube
+          - spotify
+          - whatsapp
+          - zoomus
+          - mychart
+          - tel
+          - sms
+        UIBackgroundModes:
+          - fetch
+        BGTaskSchedulerPermittedIdentifiers:
+          - org.codethecure.leafy.sync
+        LeafySupabaseURL: $(SUPABASE_URL)
+        LeafySupabaseAnonKey: $(SUPABASE_ANON_KEY)
+    entitlements:
+      path: Config/Leafy.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.org.codethecure.leafy
+        com.apple.developer.applesignin:
+          - Default
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.codethecure.leafy
+        PRODUCT_NAME: Leafy
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        SUPPORTS_MACCATALYST: NO
+
+  LeafyWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: LeafyWidgets
+        type: syncedFolder
+      - path: Shared
+        type: syncedFolder
+    dependencies:
+      - package: LeafyCore
+        product: LeafyCore
+      - sdk: WidgetKit.framework
+      - sdk: SwiftUI.framework
+    info:
+      path: Config/LeafyWidgets-Info.plist
+      properties:
+        CFBundleDisplayName: Leafy
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Config/LeafyWidgets.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.org.codethecure.leafy
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.codethecure.leafy.widgets
+        PRODUCT_NAME: LeafyWidgets
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME: WidgetBackground
+
+  LeafyTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: LeafyTests
+        type: syncedFolder
+    dependencies:
+      - target: Leafy
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.codethecure.leafy.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  Leafy:
+    build:
+      targets:
+        Leafy: all
+        LeafyWidgets: all
+        LeafyTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: true
+      coverageTargets:
+        - Leafy
+      targets:
+        - name: LeafyTests
+        - package: LeafyCore/LeafyCoreTests
+        - package: LeafySync/LeafySyncTests
+        - package: LeafyAssistantKit/LeafyAssistantKitTests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

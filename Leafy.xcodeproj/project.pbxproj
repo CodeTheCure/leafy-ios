@@ -1,0 +1,715 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D7E4B6F1611236C7836867A /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 05C80223C571047B86F7252C /* SwiftUI.framework */; };
+		40233E813FF9390329306ABE /* LeafyCore in Frameworks */ = {isa = PBXBuildFile; productRef = AD9FFA19DBA08BB6126D833C /* LeafyCore */; };
+		575C123D998A2534A00DCAD3 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 8D67C1E7B1ACB80669999E4F /* Supabase */; };
+		5A426E8AF3FD5C69EFD63D20 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F6F5BA90FB2896998D23C3DF /* WidgetKit.framework */; };
+		7287D0844740BC92B710B322 /* LeafySync in Frameworks */ = {isa = PBXBuildFile; productRef = F04A0F7CAC20F452B8BAC1DC /* LeafySync */; };
+		AF907682A44EBAB00750FAA2 /* LeafyWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 47BB7886902120B1600928DB /* LeafyWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C11A4949ECDB7395D9A8F340 /* LeafyCore in Frameworks */ = {isa = PBXBuildFile; productRef = C509F14A90FAC2BEF6F60F94 /* LeafyCore */; };
+		FC5DB072BE94944A4F74DD0E /* LeafyAssistantKit in Frameworks */ = {isa = PBXBuildFile; productRef = 92B8E296C5D0706CE3008B8B /* LeafyAssistantKit */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		029474F4CEDD45D2124DE9D0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8CB40172C452CB8EF192518E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8A4C1AD10732BE502FB94DCF;
+			remoteInfo = Leafy;
+		};
+		3A12BFD737DD00368C96C8E2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8CB40172C452CB8EF192518E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9841CC4B634C53A864FF7DB6;
+			remoteInfo = LeafyWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		4E2DBA24BC8CAD80928C5E35 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AF907682A44EBAB00750FAA2 /* LeafyWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		05C80223C571047B86F7252C /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		47BB7886902120B1600928DB /* LeafyWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LeafyWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7490E299D54A9AE9828BE450 /* LeafyCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = LeafyCore; path = Packages/LeafyCore; sourceTree = SOURCE_ROOT; };
+		87A983E1752F1EAB0CC2A3C5 /* Leafy.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Leafy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		91CAFCE419B3ED5F6CD97493 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		BF0C7B739747994AC26382AD /* LeafySync */ = {isa = PBXFileReference; lastKnownFileType = folder; name = LeafySync; path = Packages/LeafySync; sourceTree = SOURCE_ROOT; };
+		BF6741B90BF0AA79C691837F /* LeafyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LeafyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF1E187250A37D6AE820B51F /* LeafyAssistantKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = LeafyAssistantKit; path = Packages/LeafyAssistantKit; sourceTree = SOURCE_ROOT; };
+		F6F5BA90FB2896998D23C3DF /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5280D771F10A3D38D3C27E12 /* LeafyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = LeafyTests;
+			sourceTree = "<group>";
+		};
+		9D8940D6025E903D26495099 /* Leafy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = Leafy;
+			sourceTree = "<group>";
+		};
+		BBC4F29731B40B236E053D2C /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		D473CE4858F20C07AEB2C5E1 /* LeafyWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = LeafyWidgets;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7E97E88A25EEB0A5B9B0A077 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				575C123D998A2534A00DCAD3 /* Supabase in Frameworks */,
+				C11A4949ECDB7395D9A8F340 /* LeafyCore in Frameworks */,
+				7287D0844740BC92B710B322 /* LeafySync in Frameworks */,
+				FC5DB072BE94944A4F74DD0E /* LeafyAssistantKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D0495EA01E31BDA6A6235AAF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40233E813FF9390329306ABE /* LeafyCore in Frameworks */,
+				5A426E8AF3FD5C69EFD63D20 /* WidgetKit.framework in Frameworks */,
+				0D7E4B6F1611236C7836867A /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		33A7242C6750B085E74129EC = {
+			isa = PBXGroup;
+			children = (
+				AF332DA2913FA92758CE967D /* Config */,
+				9D8940D6025E903D26495099 /* Leafy */,
+				5280D771F10A3D38D3C27E12 /* LeafyTests */,
+				D473CE4858F20C07AEB2C5E1 /* LeafyWidgets */,
+				C4438AF9CF6A793B5387A776 /* Packages */,
+				BBC4F29731B40B236E053D2C /* Shared */,
+				A176EE038A1648F1D78FD195 /* Frameworks */,
+				89E9AAD186B18385FF149329 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		89E9AAD186B18385FF149329 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				87A983E1752F1EAB0CC2A3C5 /* Leafy.app */,
+				BF6741B90BF0AA79C691837F /* LeafyTests.xctest */,
+				47BB7886902120B1600928DB /* LeafyWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A176EE038A1648F1D78FD195 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				05C80223C571047B86F7252C /* SwiftUI.framework */,
+				F6F5BA90FB2896998D23C3DF /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AF332DA2913FA92758CE967D /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				91CAFCE419B3ED5F6CD97493 /* Base.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		C4438AF9CF6A793B5387A776 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				DF1E187250A37D6AE820B51F /* LeafyAssistantKit */,
+				7490E299D54A9AE9828BE450 /* LeafyCore */,
+				BF0C7B739747994AC26382AD /* LeafySync */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8A4C1AD10732BE502FB94DCF /* Leafy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6F48DB97AD75293120F0E93F /* Build configuration list for PBXNativeTarget "Leafy" */;
+			buildPhases = (
+				B0A85D575BB44614F3AC457A /* Sources */,
+				5C1D0C510A8147FB9A03E32B /* Resources */,
+				7E97E88A25EEB0A5B9B0A077 /* Frameworks */,
+				4E2DBA24BC8CAD80928C5E35 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BAA5E7008544E421F3B6C68B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9D8940D6025E903D26495099 /* Leafy */,
+				BBC4F29731B40B236E053D2C /* Shared */,
+			);
+			name = Leafy;
+			packageProductDependencies = (
+				8D67C1E7B1ACB80669999E4F /* Supabase */,
+				C509F14A90FAC2BEF6F60F94 /* LeafyCore */,
+				F04A0F7CAC20F452B8BAC1DC /* LeafySync */,
+				92B8E296C5D0706CE3008B8B /* LeafyAssistantKit */,
+			);
+			productName = Leafy;
+			productReference = 87A983E1752F1EAB0CC2A3C5 /* Leafy.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9841CC4B634C53A864FF7DB6 /* LeafyWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9188A57FE7AC47511BEB9F9B /* Build configuration list for PBXNativeTarget "LeafyWidgets" */;
+			buildPhases = (
+				94DFCB0A8C5A5D2B8A71F7B2 /* Sources */,
+				190412DEA1080875CCD79A30 /* Resources */,
+				D0495EA01E31BDA6A6235AAF /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D473CE4858F20C07AEB2C5E1 /* LeafyWidgets */,
+				BBC4F29731B40B236E053D2C /* Shared */,
+			);
+			name = LeafyWidgets;
+			packageProductDependencies = (
+				AD9FFA19DBA08BB6126D833C /* LeafyCore */,
+			);
+			productName = LeafyWidgets;
+			productReference = 47BB7886902120B1600928DB /* LeafyWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A6758DE71FB6BAD88C4BF02C /* LeafyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E860E2349ACA23F726998F9 /* Build configuration list for PBXNativeTarget "LeafyTests" */;
+			buildPhases = (
+				80E6E98596B9DFA8D201EC00 /* Sources */,
+				C6C2A3E7F15E13FBF4E9C0CA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A6550D56D2266D6B9979A7B7 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5280D771F10A3D38D3C27E12 /* LeafyTests */,
+			);
+			name = LeafyTests;
+			packageProductDependencies = (
+			);
+			productName = LeafyTests;
+			productReference = BF6741B90BF0AA79C691837F /* LeafyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8CB40172C452CB8EF192518E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					8A4C1AD10732BE502FB94DCF = {
+						DevelopmentTeam = "$(LEAFY_DEVELOPMENT_TEAM)";
+						ProvisioningStyle = Automatic;
+					};
+					9841CC4B634C53A864FF7DB6 = {
+						DevelopmentTeam = "$(LEAFY_DEVELOPMENT_TEAM)";
+						ProvisioningStyle = Automatic;
+					};
+					A6758DE71FB6BAD88C4BF02C = {
+						DevelopmentTeam = "$(LEAFY_DEVELOPMENT_TEAM)";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = EE5E80B9BB1A892FBC9C39C6 /* Build configuration list for PBXProject "Leafy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 33A7242C6750B085E74129EC;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				597B9332BCD48FA8BE960D8D /* XCRemoteSwiftPackageReference "supabase-swift" */,
+				4134D93AA1338D96FD42E1D4 /* XCLocalSwiftPackageReference "Packages/LeafyAssistantKit" */,
+				BC7F5507BF10763BE0D85305 /* XCLocalSwiftPackageReference "Packages/LeafyCore" */,
+				272BB88E6DB0A8BB9FC56E07 /* XCLocalSwiftPackageReference "Packages/LeafySync" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 89E9AAD186B18385FF149329 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8A4C1AD10732BE502FB94DCF /* Leafy */,
+				9841CC4B634C53A864FF7DB6 /* LeafyWidgets */,
+				A6758DE71FB6BAD88C4BF02C /* LeafyTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		190412DEA1080875CCD79A30 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5C1D0C510A8147FB9A03E32B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6C2A3E7F15E13FBF4E9C0CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		80E6E98596B9DFA8D201EC00 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		94DFCB0A8C5A5D2B8A71F7B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B0A85D575BB44614F3AC457A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A6550D56D2266D6B9979A7B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8A4C1AD10732BE502FB94DCF /* Leafy */;
+			targetProxy = 029474F4CEDD45D2124DE9D0 /* PBXContainerItemProxy */;
+		};
+		BAA5E7008544E421F3B6C68B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9841CC4B634C53A864FF7DB6 /* LeafyWidgets */;
+			targetProxy = 3A12BFD737DD00368C96C8E2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		038086CB551852F772613F89 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 91CAFCE419B3ED5F6CD97493 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		17A130BD88B9B05976FC1550 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.codethecure.leafy.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Leafy.app/Leafy";
+			};
+			name = Debug;
+		};
+		46C23F7D71D1ADA1699AB7B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Leafy.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/Leafy-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.codethecure.leafy;
+				PRODUCT_NAME = Leafy;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6493336DF0003B8AB1C89969 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Leafy.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/Leafy-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.codethecure.leafy;
+				PRODUCT_NAME = Leafy;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6691F9CE6D1CC83A6BF1FFE1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = Config/LeafyWidgets.entitlements;
+				INFOPLIST_FILE = "Config/LeafyWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.codethecure.leafy.widgets;
+				PRODUCT_NAME = LeafyWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CEB91631C35437ECBA5C9F5B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = Config/LeafyWidgets.entitlements;
+				INFOPLIST_FILE = "Config/LeafyWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.codethecure.leafy.widgets;
+				PRODUCT_NAME = LeafyWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CF4C610FBF2969CD7E70637C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 91CAFCE419B3ED5F6CD97493 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EB9BF779B8F55A5CE606CCE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.codethecure.leafy.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Leafy.app/Leafy";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3E860E2349ACA23F726998F9 /* Build configuration list for PBXNativeTarget "LeafyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17A130BD88B9B05976FC1550 /* Debug */,
+				EB9BF779B8F55A5CE606CCE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6F48DB97AD75293120F0E93F /* Build configuration list for PBXNativeTarget "Leafy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6493336DF0003B8AB1C89969 /* Debug */,
+				46C23F7D71D1ADA1699AB7B9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9188A57FE7AC47511BEB9F9B /* Build configuration list for PBXNativeTarget "LeafyWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CEB91631C35437ECBA5C9F5B /* Debug */,
+				6691F9CE6D1CC83A6BF1FFE1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EE5E80B9BB1A892FBC9C39C6 /* Build configuration list for PBXProject "Leafy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF4C610FBF2969CD7E70637C /* Debug */,
+				038086CB551852F772613F89 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		272BB88E6DB0A8BB9FC56E07 /* XCLocalSwiftPackageReference "Packages/LeafySync" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LeafySync;
+		};
+		4134D93AA1338D96FD42E1D4 /* XCLocalSwiftPackageReference "Packages/LeafyAssistantKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LeafyAssistantKit;
+		};
+		BC7F5507BF10763BE0D85305 /* XCLocalSwiftPackageReference "Packages/LeafyCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/LeafyCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		597B9332BCD48FA8BE960D8D /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = exactVersion;
+				version = 2.55.8;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8D67C1E7B1ACB80669999E4F /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 597B9332BCD48FA8BE960D8D /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+		92B8E296C5D0706CE3008B8B /* LeafyAssistantKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LeafyAssistantKit;
+		};
+		AD9FFA19DBA08BB6126D833C /* LeafyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LeafyCore;
+		};
+		C509F14A90FAC2BEF6F60F94 /* LeafyCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LeafyCore;
+		};
+		F04A0F7CAC20F452B8BAC1DC /* LeafySync */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LeafySync;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8CB40172C452CB8EF192518E /* Project object */;
+}

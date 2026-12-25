@@ -1,0 +1,17 @@
+// Shared build settings for every Leafy target.
+// Public client config for Supabase lives in Secrets.xcconfig (gitignored). When it is missing or
+// empty, Leafy runs fully offline and signed-out — every feature except sync still works.
+
+SUPABASE_URL =
+SUPABASE_ANON_KEY =
+// Optional: the reversed iOS client id from Google Cloud, only needed if you switch Google
+// sign-in from the Supabase web flow to the native GoogleSignIn SDK. Not used by default.
+GOOGLE_REVERSED_CLIENT_ID =
+
+// Optional: your Apple Developer team id (needed for device builds, Sign in with Apple,
+// App Groups on device and Live Activities on device).
+LEAFY_DEVELOPMENT_TEAM =
+
+#include? "Secrets.xcconfig"
+
+DEVELOPMENT_TEAM = $(LEAFY_DEVELOPMENT_TEAM)

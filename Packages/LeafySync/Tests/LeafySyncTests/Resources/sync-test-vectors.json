@@ -1,0 +1,32 @@
+{
+  "description": "Rivertide E2E sync test vectors (docs/SYNC.md §3). Fake fixed keys — never use outside tests.",
+  "userId": "7f2c1e9a-3b4d-4e5f-8a9b-0c1d2e3f4a5b",
+  "recoveryKey": {
+    "hex": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+    "text": "40GJ-48S4-4MK2-EA19-58NJ-RB9E-5WR3-2CHK-6GTK-CDSR-74X3-PF1X-7RZG"
+  },
+  "dek": {
+    "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f"
+  },
+  "kek": {
+    "info": "rivertide/kek/v1",
+    "saltB64": "QEFCQ0RFRkdISUpLTE1OTw==",
+    "hex": "70cd7c20bc082d0de870d3483900df06ecced4547ba596823964e64838cf38dc"
+  },
+  "wrap": {
+    "aad": "rivertide/dek/v1|7f2c1e9a-3b4d-4e5f-8a9b-0c1d2e3f4a5b",
+    "nonceB64": "YGFiY2RlZmdoaWpr",
+    "ctB64": "T1Gy8OEdxs1wDX775K4uUOwIg1j8GbL2CWRJK3WUPlREaUYnOUg2TvRkW4FqfmJs"
+  },
+  "record": {
+    "collection": "notes",
+    "id": "0b8f4d2e-6a1c-4f3b-9e7d-5c2a1b0f9e8d",
+    "modifiedAt": 1795000000000,
+    "deviceId": "device-a",
+    "deleted": false,
+    "aad": "rivertide/rec/v2|7f2c1e9a-3b4d-4e5f-8a9b-0c1d2e3f4a5b|notes|0b8f4d2e-6a1c-4f3b-9e7d-5c2a1b0f9e8d|1795000000000|device-a|0",
+    "nonceB64": "cHFyc3R1dnd4eXp7",
+    "plaintextJson": "{\"id\":\"0b8f4d2e-6a1c-4f3b-9e7d-5c2a1b0f9e8d\",\"title\":\"Questions for Dr. Rao\",\"body\":\"Ask about the tingling in my fingers after cycle 3.\",\"pinned\":false,\"source\":\"voice\",\"createdAt\":\"2026-11-26T15:00:00.000Z\",\"updatedAt\":\"2026-11-26T15:00:00.000Z\"}",
+    "ctB64": "bKXTQ5HzvgQmElDmtXLU+ptW9O4pryqJx6MAIXPTOwsMJBvgqehQB/TZF10eoJyAjJHVacQ+VsIptnSEgHXSbVO0NY4M13FmWKL/VYCikt1meKH320iu3DYCQB3ojQlNKU26K9ukRUgcZwFcpiWKsd1BVR10IyNMAh2CQZmjXPeR1+rKeEvU5/59q9m+6z6TKLoUh2bS2u7jY2Ag1VgdLW8ApXyhMuzAta3kxTtoAFNEN6uN3t5vgI5SFBRZBwIuW2aPWFB4cD5SBL2veXE3SyQDEGPcZ44MeESDJBmWylE6Fi8yqLQCck8rAT/2sT377bG513g4PBRfYcsrUtKSwKt5x49mT+fM"
+  }
+}
